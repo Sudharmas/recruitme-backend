@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Diagram>
+  <ID>JAVA</ID>
+  <OriginalElement>/Users/sudharmas/project-recruitme-ai/recruitmeai-backend/src/main/java</OriginalElement>
+  <nodes>
+    <node x="-125.0" y="3673.0">ai.recruitme.backend.dto.AuthResponse</node>
+    <node x="975.0" y="1125.0">ai.recruitme.backend.model.Organization</node>
+    <node x="1263.5" y="4352.0">ai.recruitme.backend.config.ApplicationConfig</node>
+    <node x="2222.5" y="4596.0">ai.recruitme.backend.controller.UserController</node>
+    <node x="3370.5" y="4376.0">ai.recruitme.backend.controller.AdminActivityController</node>
+    <node x="534.0" y="4358.5">ai.recruitme.backend.config.JwtService</node>
+    <node x="2395.0" y="1029.0">ai.recruitme.backend.model.Candidate</node>
+    <node x="958.5" y="2629.5">ai.recruitme.backend.repository.OrganizationRepository</node>
+    <node x="1743.5" y="2169.0">ai.recruitme.backend.model.User</node>
+    <node x="1061.0" y="3724.0">ai.recruitme.backend.service.OrganizationService</node>
+    <node x="155.0" y="3649.0">ai.recruitme.backend.dto.LoginRequest</node>
+    <node x="2455.0" y="4352.0">ai.recruitme.backend.controller.CandidateController</node>
+    <node x="1904.0" y="4764.0">ai.recruitme.backend.config.SecurityConfig</node>
+    <node x="-122.5" y="4740.0">ai.recruitme.backend.controller.AuthController</node>
+    <node x="-117.5" y="864.0">ai.recruitme.backend.controller.JobPostController</node>
+    <node x="2130.0" y="4376.0">ai.recruitme.backend.service.UserService</node>
+    <node x="1609.5" y="4196.0">ai.recruitme.backend.config.JwtFilter</node>
+    <node x="713.0" y="4160.0">ai.recruitme.backend.controller.HRManagementController</node>
+    <node x="3211.5" y="3725.5">ai.recruitme.backend.repository.MessageRepository</node>
+    <node x="2776.5" y="3724.0">ai.recruitme.backend.service.CandidateService</node>
+    <node x="387.5" y="689.5">ai.recruitme.backend.repository.JobPostRepository</node>
+    <node x="3037.0" y="4764.0">ai.recruitme.backend.controller.MessageController</node>
+    <node x="-132.5" y="-19.0">ai.recruitme.backend.model.JobPost</node>
+    <node x="550.5" y="3724.0">ai.recruitme.backend.controller.OrganizationController</node>
+    <node x="415.0" y="3261.0">ai.recruitme.backend.dto.SignupRequest</node>
+    <node x="2858.0" y="4184.0">ai.recruitme.backend.service.MessageService</node>
+    <node x="2880.5" y="2629.5">ai.recruitme.backend.repository.CandidateRepository</node>
+    <node x="-65.0" y="4364.0">ai.recruitme.backend.service.AuthService</node>
+    <node x="1620.5" y="3700.0">ai.recruitme.backend.util.JwtUtil</node>
+    <node x="334.0" y="862.5">ai.recruitme.backend.controller.ApplicationController</node>
+    <node x="2575.0" y="2481.0">ai.recruitme.backend.model.Shortlist</node>
+    <node x="1854.0" y="1224.0">ai.recruitme.backend.model.User.Role</node>
+    <node x="2009.0" y="3713.5">ai.recruitme.backend.repository.UserRepository</node>
+    <node x="3475.0" y="4596.0">ai.recruitme.backend.config.WebConfig</node>
+    <node x="3135.0" y="1629.0">ai.recruitme.backend.model.Message</node>
+    <node x="1697.5" y="4580.0">ai.recruitme.backend.BackendApplication</node>
+    <node x="2522.0" y="3767.0">ai.recruitme.backend.repository.ShortlistRepository</node>
+  </nodes>
+  <notes />
+  <edges>
+    <edge source="ai.recruitme.backend.controller.HRManagementController" target="ai.recruitme.backend.repository.UserRepository" relationship="TO_ONE">
+      <point x="0.0" y="-82.0" />
+      <point x="966.0" y="4038.0" />
+      <point x="2429.0" y="4038.0" />
+      <point x="2429.0" y="3782.0" />
+      <point x="177.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.AuthService" target="ai.recruitme.backend.repository.OrganizationRepository" relationship="TO_ONE">
+      <point x="231.0" y="0.0" />
+      <point x="516.5" y="4422.0" />
+      <point x="516.5" y="3697.0" />
+      <point x="1281.0" y="3697.0" />
+      <point x="135.0" y="32.5" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.MessageService" target="ai.recruitme.backend.model.Shortlist" relationship="CREATE">
+      <point x="77.0" y="-58.0" />
+      <point x="3163.0" y="2727.0" />
+      <point x="111.0" y="65.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.model.User" target="ai.recruitme.backend.model.User.Role" relationship="TO_ONE">
+      <point x="40.0" y="-493.0" />
+      <point x="0.0" y="58.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.AuthController" target="ai.recruitme.backend.repository.UserRepository" relationship="TO_ONE">
+      <point x="0.0" y="-82.0" />
+      <point x="106.0" y="4536.0" />
+      <point x="2429.0" y="4536.0" />
+      <point x="2429.0" y="3782.0" />
+      <point x="177.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.JobPostController" target="ai.recruitme.backend.model.JobPost" relationship="DEPENDENCY">
+      <point x="0.0" y="-58.0" />
+      <point x="86.0" y="809.0" />
+      <point x="-14.0" y="809.0" />
+      <point x="0.0" y="301.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.CandidateController" target="ai.recruitme.backend.model.Candidate" relationship="DEPENDENCY">
+      <point x="251.0" y="-63.5" />
+      <point x="3819.0" y="4358.5" />
+      <point x="3819.0" y="2351.0" />
+      <point x="2839.0" y="2351.0" />
+      <point x="2839.0" y="1282.0" />
+      <point x="111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.repository.OrganizationRepository" target="ai.recruitme.backend.model.Organization" relationship="DEPENDENCY">
+      <point x="0.0" y="32.5" />
+      <point x="1146.0" y="3674.0" />
+      <point x="941.0" y="3674.0" />
+      <point x="941.0" y="1282.0" />
+      <point x="-111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.MessageService" target="ai.recruitme.backend.repository.ShortlistRepository" relationship="TO_ONE">
+      <point x="62.0" y="-58.0" />
+      <point x="3148.0" y="3896.5" />
+      <point x="2626.0" y="3896.5" />
+      <point x="0.0" y="15.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.MessageService" target="ai.recruitme.backend.service.OrganizationService" relationship="TO_ONE">
+      <point x="15.0" y="-58.0" />
+      <point x="3101.0" y="3977.5" />
+      <point x="1271.0" y="3977.5" />
+      <point x="5.0" y="58.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.ApplicationController" target="ai.recruitme.backend.repository.JobPostRepository" relationship="TO_ONE">
+      <point x="0.0" y="-59.5" />
+      <point x="526.0" y="834.0" />
+      <point x="541.0" y="834.0" />
+      <point x="15.0" y="32.5" />
+    </edge>
+    <edge source="ai.recruitme.backend.config.ApplicationConfig" target="ai.recruitme.backend.repository.UserRepository" relationship="TO_ONE">
+      <point x="0.0" y="70.0" />
+      <point x="1546.0" y="4536.0" />
+      <point x="2429.0" y="4536.0" />
+      <point x="2429.0" y="3782.0" />
+      <point x="177.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.AuthController" target="ai.recruitme.backend.model.User" relationship="DEPENDENCY">
+      <point x="-15.0" y="-82.0" />
+      <point x="91.0" y="4517.0" />
+      <point x="-82.5" y="4517.0" />
+      <point x="-82.5" y="4097.0" />
+      <point x="2399.0" y="4097.0" />
+      <point x="2399.0" y="2662.0" />
+      <point x="162.5" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.repository.UserRepository" target="ai.recruitme.backend.model.User" relationship="DEPENDENCY">
+      <point x="177.0" y="-15.0" />
+      <point x="2399.0" y="3767.0" />
+      <point x="2399.0" y="2662.0" />
+      <point x="162.5" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.HRManagementController" target="ai.recruitme.backend.model.User" relationship="DEPENDENCY">
+      <point x="-15.0" y="-82.0" />
+      <point x="951.0" y="4097.0" />
+      <point x="2399.0" y="4097.0" />
+      <point x="2399.0" y="2662.0" />
+      <point x="162.5" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.config.SecurityConfig" target="ai.recruitme.backend.config.SecurityConfig" relationship="DEPENDENCY">
+      <point x="0.0" y="58.0" />
+      <point x="2106.0" y="4921.5" />
+      <point x="2325.5" y="4921.5" />
+      <point x="2325.5" y="4822.0" />
+      <point x="202.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.AuthService" target="ai.recruitme.backend.model.Organization" relationship="CREATE">
+      <point x="-231.0" y="30.0" />
+      <point x="-165.0" y="4452.0" />
+      <point x="-165.0" y="1267.0" />
+      <point x="-111.0" y="-15.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.util.JwtUtil" target="ai.recruitme.backend.util.JwtUtil" relationship="DEPENDENCY">
+      <point x="0.0" y="-82.0" />
+      <point x="1786.0" y="3615.5" />
+      <point x="1969.0" y="3615.5" />
+      <point x="1969.0" y="3782.0" />
+      <point x="165.5" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.JobPostController" target="ai.recruitme.backend.repository.JobPostRepository" relationship="TO_ONE">
+      <point x="-15.0" y="-58.0" />
+      <point x="71.0" y="834.0" />
+      <point x="541.0" y="834.0" />
+      <point x="15.0" y="32.5" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.AuthService" target="ai.recruitme.backend.dto.SignupRequest" relationship="DEPENDENCY">
+      <point x="231.0" y="-15.0" />
+      <point x="501.5" y="4407.0" />
+      <point x="-24.5" y="181.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.AdminActivityController" target="ai.recruitme.backend.model.Message" relationship="DEPENDENCY">
+      <point x="0.0" y="-46.0" />
+      <point x="3586.0" y="4191.5" />
+      <point x="3793.0" y="4191.5" />
+      <point x="3793.0" y="1882.0" />
+      <point x="111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.OrganizationController" target="ai.recruitme.backend.repository.OrganizationRepository" relationship="TO_ONE">
+      <point x="-15.0" y="-58.0" />
+      <point x="771.0" y="3697.0" />
+      <point x="1281.0" y="3697.0" />
+      <point x="135.0" y="32.5" />
+    </edge>
+    <edge source="ai.recruitme.backend.repository.ShortlistRepository" target="ai.recruitme.backend.model.Shortlist" relationship="DEPENDENCY">
+      <point x="60.0" y="-15.0" />
+      <point x="0.0" y="181.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.AuthService" target="ai.recruitme.backend.util.JwtUtil" relationship="TO_ONE">
+      <point x="-55.0" y="-58.0" />
+      <point x="111.0" y="4126.0" />
+      <point x="1786.0" y="4126.0" />
+      <point x="0.0" y="82.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.MessageController" target="ai.recruitme.backend.model.Message" relationship="DEPENDENCY">
+      <point x="269.0" y="0.0" />
+      <point x="3834.0" y="4822.0" />
+      <point x="3834.0" y="2336.0" />
+      <point x="3793.0" y="2336.0" />
+      <point x="3793.0" y="1882.0" />
+      <point x="111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.AuthController" target="ai.recruitme.backend.dto.LoginRequest" relationship="DEPENDENCY">
+      <point x="-228.5" y="0.0" />
+      <point x="-150.0" y="4822.0" />
+      <point x="-150.0" y="3655.5" />
+      <point x="126.0" y="3655.5" />
+      <point x="126.0" y="3782.0" />
+      <point x="-111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.AuthController" target="ai.recruitme.backend.service.AuthService" relationship="TO_ONE">
+      <point x="45.0" y="-82.0" />
+      <point x="-15.0" y="58.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.MessageController" target="ai.recruitme.backend.service.MessageService" relationship="TO_ONE">
+      <point x="-220.0" y="-58.0" />
+      <point x="0.0" y="58.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.CandidateController" target="ai.recruitme.backend.service.CandidateService" relationship="TO_ONE">
+      <point x="78.0" y="-70.0" />
+      <point x="-162.0" y="58.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.MessageService" target="ai.recruitme.backend.model.Message" relationship="CREATE">
+      <point x="108.0" y="-58.0" />
+      <point x="-52.0" y="253.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.AuthController" target="ai.recruitme.backend.dto.AuthResponse" relationship="CREATE">
+      <point x="-203.5" y="-82.0" />
+      <point x="-97.5" y="4437.0" />
+      <point x="-120.0" y="4437.0" />
+      <point x="-120.0" y="4315.5" />
+      <point x="-97.5" y="4315.5" />
+      <point x="-83.5" y="109.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.AdminActivityController" target="ai.recruitme.backend.repository.MessageRepository" relationship="TO_ONE">
+      <point x="-215.5" y="0.0" />
+      <point x="3343.0" y="4422.0" />
+      <point x="3343.0" y="4176.5" />
+      <point x="3486.0" y="4176.5" />
+      <point x="0.0" y="56.5" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.OrganizationService" target="ai.recruitme.backend.repository.OrganizationRepository" relationship="TO_ONE">
+      <point x="-15.0" y="-58.0" />
+      <point x="1251.0" y="3697.0" />
+      <point x="1281.0" y="3697.0" />
+      <point x="135.0" y="32.5" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.CandidateService" target="ai.recruitme.backend.repository.CandidateRepository" relationship="TO_ONE">
+      <point x="-15.0" y="-58.0" />
+      <point x="-95.0" y="32.5" />
+    </edge>
+    <edge source="ai.recruitme.backend.repository.MessageRepository" target="ai.recruitme.backend.model.Message" relationship="DEPENDENCY">
+      <point x="274.5" y="0.0" />
+      <point x="3793.0" y="3782.0" />
+      <point x="3793.0" y="1882.0" />
+      <point x="111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.OrganizationController" target="ai.recruitme.backend.model.Organization" relationship="DEPENDENCY">
+      <point x="0.0" y="-58.0" />
+      <point x="786.0" y="3674.0" />
+      <point x="941.0" y="3674.0" />
+      <point x="941.0" y="1282.0" />
+      <point x="-111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.config.SecurityConfig" target="ai.recruitme.backend.config.JwtFilter" relationship="TO_ONE">
+      <point x="-31.0" y="-58.0" />
+      <point x="229.0" y="46.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.CandidateService" target="ai.recruitme.backend.model.Candidate" relationship="DEPENDENCY">
+      <point x="0.0" y="-58.0" />
+      <point x="2946.0" y="2712.0" />
+      <point x="2839.0" y="2712.0" />
+      <point x="2839.0" y="1282.0" />
+      <point x="111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.config.JwtFilter" target="ai.recruitme.backend.util.JwtUtil" relationship="TO_ONE">
+      <point x="0.0" y="-46.0" />
+      <point x="1846.0" y="4126.0" />
+      <point x="1786.0" y="4126.0" />
+      <point x="0.0" y="82.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.UserService" target="ai.recruitme.backend.model.User" relationship="DEPENDENCY">
+      <point x="0.0" y="46.0" />
+      <point x="2266.0" y="4517.0" />
+      <point x="-82.5" y="4517.0" />
+      <point x="-82.5" y="4097.0" />
+      <point x="2399.0" y="4097.0" />
+      <point x="2399.0" y="2662.0" />
+      <point x="162.5" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.AuthController" target="ai.recruitme.backend.config.JwtService" relationship="TO_ONE">
+      <point x="228.5" y="0.0" />
+      <point x="686.0" y="4822.0" />
+      <point x="0.0" y="63.5" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.MessageService" target="ai.recruitme.backend.model.User" relationship="DEPENDENCY">
+      <point x="-15.0" y="-58.0" />
+      <point x="3071.0" y="4097.0" />
+      <point x="2399.0" y="4097.0" />
+      <point x="2399.0" y="2662.0" />
+      <point x="162.5" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.MessageService" target="ai.recruitme.backend.repository.MessageRepository" relationship="TO_ONE">
+      <point x="228.0" y="0.0" />
+      <point x="3343.0" y="4242.0" />
+      <point x="3343.0" y="4176.5" />
+      <point x="3486.0" y="4176.5" />
+      <point x="0.0" y="56.5" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.UserService" target="ai.recruitme.backend.repository.UserRepository" relationship="TO_ONE">
+      <point x="136.0" y="0.0" />
+      <point x="2429.0" y="4422.0" />
+      <point x="2429.0" y="3782.0" />
+      <point x="177.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.BackendApplication" target="ai.recruitme.backend.BackendApplication" relationship="DEPENDENCY">
+      <point x="0.0" y="62.0" />
+      <point x="1846.0" y="4721.5" />
+      <point x="2012.0" y="4721.5" />
+      <point x="2012.0" y="4642.0" />
+      <point x="148.5" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.CandidateController" target="ai.recruitme.backend.repository.UserRepository" relationship="TO_ONE">
+      <point x="-251.0" y="0.0" />
+      <point x="2429.0" y="4422.0" />
+      <point x="2429.0" y="3782.0" />
+      <point x="177.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.AuthService" target="ai.recruitme.backend.model.User" relationship="CREATE">
+      <point x="-231.0" y="45.0" />
+      <point x="-180.0" y="4467.0" />
+      <point x="-180.0" y="1107.5" />
+      <point x="2055.5" y="1107.5" />
+      <point x="149.5" y="-493.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.model.User.Role" target="ai.recruitme.backend.model.User" relationship="INNER_CLASS">
+      <point x="15.0" y="58.0" />
+      <point x="55.0" y="-493.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.UserController" target="ai.recruitme.backend.service.UserService" relationship="TO_ONE">
+      <point x="-175.0" y="-46.0" />
+      <point x="-15.0" y="46.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.AuthService" target="ai.recruitme.backend.dto.LoginRequest" relationship="DEPENDENCY">
+      <point x="0.0" y="-58.0" />
+      <point x="166.0" y="4167.5" />
+      <point x="126.0" y="4167.5" />
+      <point x="126.0" y="3782.0" />
+      <point x="-111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.repository.CandidateRepository" target="ai.recruitme.backend.model.Candidate" relationship="DEPENDENCY">
+      <point x="-145.5" y="0.0" />
+      <point x="2839.0" y="2662.0" />
+      <point x="2839.0" y="1282.0" />
+      <point x="111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.controller.CandidateController" target="ai.recruitme.backend.model.User" relationship="DEPENDENCY">
+      <point x="0.0" y="70.0" />
+      <point x="2706.0" y="4517.0" />
+      <point x="-82.5" y="4517.0" />
+      <point x="-82.5" y="4097.0" />
+      <point x="2399.0" y="4097.0" />
+      <point x="2399.0" y="2662.0" />
+      <point x="162.5" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.MessageService" target="ai.recruitme.backend.repository.UserRepository" relationship="TO_ONE">
+      <point x="0.0" y="-58.0" />
+      <point x="3086.0" y="4038.0" />
+      <point x="2429.0" y="4038.0" />
+      <point x="2429.0" y="3782.0" />
+      <point x="177.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.repository.JobPostRepository" target="ai.recruitme.backend.model.JobPost" relationship="DEPENDENCY">
+      <point x="0.0" y="32.5" />
+      <point x="526.0" y="809.0" />
+      <point x="-14.0" y="809.0" />
+      <point x="0.0" y="301.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.AuthService" target="ai.recruitme.backend.repository.UserRepository" relationship="TO_ONE">
+      <point x="0.0" y="58.0" />
+      <point x="166.0" y="4536.0" />
+      <point x="2429.0" y="4536.0" />
+      <point x="2429.0" y="3782.0" />
+      <point x="177.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.AuthService" target="ai.recruitme.backend.dto.AuthResponse" relationship="CREATE">
+      <point x="-231.0" y="0.0" />
+      <point x="-120.0" y="4422.0" />
+      <point x="-120.0" y="4315.5" />
+      <point x="-97.5" y="4315.5" />
+      <point x="-83.5" y="109.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.service.OrganizationService" target="ai.recruitme.backend.model.Organization" relationship="DEPENDENCY">
+      <point x="0.0" y="-58.0" />
+      <point x="1266.0" y="3674.0" />
+      <point x="941.0" y="3674.0" />
+      <point x="941.0" y="1282.0" />
+      <point x="-111.0" y="0.0" />
+    </edge>
+    <edge source="ai.recruitme.backend.config.JwtService" target="ai.recruitme.backend.config.JwtService" relationship="DEPENDENCY">
+      <point x="0.0" y="-63.5" />
+      <point x="686.0" y="4142.5" />
+      <point x="1236.5" y="4142.5" />
+      <point x="1236.5" y="4422.0" />
+      <point x="152.0" y="0.0" />
+    </edge>
+  </edges>
+  <settings layout="Hierarchic Compact" zoom="0.15702479338842976" showDependencies="true" x="1837.0" y="2461.5" />
+  <SelectedNodes />
+  <Categories>
+    <Category>Constructors</Category>
+    <Category>Fields</Category>
+    <Category>Inner Classes</Category>
+    <Category>Methods</Category>
+    <Category>Properties</Category>
+  </Categories>
+  <SCOPE>All</SCOPE>
+  <VISIBILITY>private</VISIBILITY>
+</Diagram>
+
